@@ -1,0 +1,10 @@
+{
+  "meow":"tailwindcss -i ./src/input.css -o ./src/output.css --watch",
+  "devDependencies": {
+    "tailwindcss": "^4.1.10"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.10",
+    "express": "^5.1.0"
+  }
+}
